@@ -13,4 +13,4 @@ no rights to those inputs are granted here.
 The October peer-review package is retained unchanged with its historical terms; those
 terms are not asserted as the terms of this new release. The owner-confirmed destination
 is https://github.com/Stella-779/ESMO_MIDAS_final_release. Local preparation/integration
-does not constitute publication; no upload was performed by the preparation worker.
+is distinct from remote publication; see the repository for current publication status.
