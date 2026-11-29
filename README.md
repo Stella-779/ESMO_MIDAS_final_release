@@ -1,4 +1,4 @@
-# ESMO–MIDAS: analysis code and figure summaries
+# ESMO–MIDAS: data and code 
 
 **Global analysis of real-world consumption and expenditure versus clinical benefit of novel oncology drugs**
 
