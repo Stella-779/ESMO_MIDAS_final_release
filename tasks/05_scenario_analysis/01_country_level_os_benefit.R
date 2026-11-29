@@ -1,9 +1,6 @@
 rm(list = ls())
-# Publication-only replay uses saved final totals; never runs analysis/table writes.
-figure4_args <- commandArgs(trailingOnly = TRUE)
-FIGURE4_ONLY <- length(figure4_args) > 0L && figure4_args[[1]] == "--figure4-only"
-if (FIGURE4_ONLY && length(figure4_args) != 2L)
-  stop("Usage: Rscript tasks/05_scenario_analysis/01_country_level_os_benefit.R [--figure4-only OUTPUT.pdf]")
+if ("--figure4-only" %in% commandArgs(trailingOnly = TRUE))
+  stop("Figure-4-only publication styling is not included in this release. Run without --figure4-only.")
 source("tasks/02_descriptive/helpers/country_scope.R")
 
 # Preserve exact boundaries while distinguishing non-zero and near-100 shares.
@@ -60,10 +57,8 @@ OUT_T1 <- file.path(OUT_TABLE_DIR, "table1_eu_us_groups_su_usd_os_benefit.csv")
 OUT_T2 <- file.path(OUT_TABLE_DIR, "table2_other_groups_su_usd_os_benefit.csv")
 OUT_FINAL <- file.path(OUT_TABLE_DIR, "final_table_os_benefit.csv")
 
-if (!FIGURE4_ONLY) {
-  dir.create(OUT_TABLE_DIR, recursive = TRUE, showWarnings = FALSE)
-  dir.create(OUT_FIG_DIR, recursive = TRUE, showWarnings = FALSE)
-}
+dir.create(OUT_TABLE_DIR, recursive = TRUE, showWarnings = FALSE)
+dir.create(OUT_FIG_DIR, recursive = TRUE, showWarnings = FALSE)
 
 normalize_country <- function(x) {
   x <- str_to_upper(x)
@@ -126,17 +121,6 @@ fmt_point_or_median_iqr <- function(x, digits = 2, percentage = FALSE) {
   fmt_median_iqr(x, digits, percentage)
 }
 
-if (FIGURE4_ONLY) {
-  source("tasks/05_scenario_analysis/figure4_publication_style.R")
-  country_benefit_summary <- figure4_final_totals(OUT_COUNTRY_BENEFIT_TABLE)
-  valid_countries <- distinct(country_benefit_summary, group, country)
-  country_benefit_summary_all <- country_benefit_summary %>%
-    complete(nesting(group, country), benefit = c("with OS benefit", "without OS benefit"),
-             fill = list(has_record = FALSE))
-  country_order_key <- country_benefit_summary %>% group_by(group, country) %>%
-    summarise(su_country_total = sum(su_total), .groups = "drop")
-  group_levels <- c("US", "European sample", "Other high income", "Other middle income")
-} else {
 eu_us_set <- read_csv(PATH_EU_US_REF, show_col_types = FALSE) %>%
   transmute(country = normalize_country(country_name)) %>%
   filter(!is.na(country), country != "") %>%
@@ -349,8 +333,6 @@ country_benefit_summary <- country_benefit_summary %>%
 
 write_csv(country_benefit_summary %>% arrange(country, benefit), OUT_COUNTRY_BENEFIT_TABLE)
 
-}
-
 build_and_save_plot <- function(groups_keep, out_pdf, width_in = 14, height_in = 8.5) {
   country_order_sub <- country_order_key %>%
     filter(group %in% groups_keep) %>%
@@ -451,18 +433,7 @@ build_and_save_plot <- function(groups_keep, out_pdf, width_in = 14, height_in =
   combined_plot <- figure_collection_style_country_pair(combined_plot, "Appendix OS-benefit figure")
   if (all(c("Other high income", "Other middle income") %in% groups_keep))
     combined_plot[[2]] <- combined_plot[[2]] + labs(x = "")
-  if (FIGURE4_ONLY) {
-    combined_plot <- figure4_publication_style(combined_plot)
-    ggsave(out_pdf, combined_plot, width = 180, height = 126, units = "mm",
-           device = grDevices::cairo_pdf, family = "Helvetica", bg = "white")
-  } else {
-    ggsave(out_pdf, combined_plot, width = width_in, height = height_in, units = "in")
-  }
-}
-
-if (FIGURE4_ONLY) {
-  build_and_save_plot(c("US", "European sample"), figure4_args[[2]])
-  quit(save = "no")
+  ggsave(out_pdf, combined_plot, width = width_in, height = height_in, units = "in")
 }
 
 build_and_save_plot(c("US", "European sample"), OUT_PDF_EU_US, width_in = 10.5, height_in = 5.65)

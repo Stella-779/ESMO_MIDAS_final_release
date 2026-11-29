@@ -2,7 +2,7 @@
 
 Use the exact study input versions at the paths in [REQUIRED_INPUTS.md](REQUIRED_INPUTS.md).
 Headers are case-sensitive; retain UTF-8, identifiers, signed values and missingness.
-All inputs are external, not the figure-summary CSVs in this repository.
+These schemas describe the external analysis inputs.
 
 ## Licensed MIDAS extracts
 
@@ -30,8 +30,7 @@ One row per medicine; 53 unique nonempty `drug_std` keys matching the main cohor
 | `demonstrated_os_benefit` | Explicit `0`/`1`; No demonstrated benefit does not establish evidence of no benefit |
 | `breakthrough`, `fasttrack`, `priority_review`, `orphan_designation`, `accelerated_approval` | Explicit `0`/`1` for each |
 
-Supply complete reviewed metadata; the analysis does not infer these classifications
-from prose or reconstruct the evidence/adjudications. Additional provenance columns may remain.
+Supply complete reviewed classifications in the metadata. Additional provenance columns may remain.
 
 ## Main cohort: `main_2y/eligible_drugs.csv`
 
@@ -63,4 +62,4 @@ All three files require `measure_name`, `sex_name`, `age_name`, `location_name`,
 `DALYs (Disability-Adjusted Life Years)`, sex `Both`, age `All ages`, metric `Rate`.
 Retain matched causes/approval-year coverage. Combined rates must be unique by
 country/year/cause after exact duplicate removal. `val` is used as supplied; verify
-denominator/units against the external source, not inferred age-standardisation.
+denominator/units against the external source.
