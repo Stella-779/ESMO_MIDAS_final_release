@@ -1,0 +1,101 @@
+panel,country_order,country,region,benefit_class,outcome,value,unit,record_status,country_total,share_percent,without_benefit_annotation,share_status,window_quarters,source_path
+A,1,UNITED STATES OF AMERICA,US,SCB,consumption,189.86,standard units per 10000 population,present,382.09,49.7,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,1,UNITED STATES OF AMERICA,US,Non-SCB,consumption,192.24,standard units per 10000 population,present,382.09,50.3,50,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,1,UNITED STATES OF AMERICA,US,SCB,expenditure,28264.12,2024 Q4 USD per 10000 population,present,135141.24,20.9,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,1,UNITED STATES OF AMERICA,US,Non-SCB,expenditure,106877.12,2024 Q4 USD per 10000 population,present,135141.24,79.1,79,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,2,AUSTRIA,European sample,SCB,consumption,537.91,standard units per 10000 population,present,1162.31,46.3,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,2,AUSTRIA,European sample,Non-SCB,consumption,624.40,standard units per 10000 population,present,1162.31,53.7,54,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,2,AUSTRIA,European sample,SCB,expenditure,34407.67,2024 Q4 USD per 10000 population,present,157329.76,21.9,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,2,AUSTRIA,European sample,Non-SCB,expenditure,122922.09,2024 Q4 USD per 10000 population,present,157329.76,78.1,78,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,3,GERMANY,European sample,SCB,consumption,348.47,standard units per 10000 population,present,712.21,48.9,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,3,GERMANY,European sample,Non-SCB,consumption,363.73,standard units per 10000 population,present,712.21,51.1,51,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,3,GERMANY,European sample,SCB,expenditure,31287.33,2024 Q4 USD per 10000 population,present,98773.35,31.7,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,3,GERMANY,European sample,Non-SCB,expenditure,67486.03,2024 Q4 USD per 10000 population,present,98773.35,68.3,68,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,4,FRANCE,European sample,SCB,consumption,346.00,standard units per 10000 population,present,625.41,55.3,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,4,FRANCE,European sample,Non-SCB,consumption,279.40,standard units per 10000 population,present,625.41,44.7,45,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,4,FRANCE,European sample,SCB,expenditure,37971.26,2024 Q4 USD per 10000 population,present,112706.50,33.7,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,4,FRANCE,European sample,Non-SCB,expenditure,74735.24,2024 Q4 USD per 10000 population,present,112706.50,66.3,66,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,5,ITALY,European sample,SCB,consumption,146.54,standard units per 10000 population,present,470.18,31.2,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,5,ITALY,European sample,Non-SCB,consumption,323.64,standard units per 10000 population,present,470.18,68.8,69,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,5,ITALY,European sample,SCB,expenditure,25342.11,2024 Q4 USD per 10000 population,present,63231.79,40.1,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,5,ITALY,European sample,Non-SCB,expenditure,37889.68,2024 Q4 USD per 10000 population,present,63231.79,59.9,60,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,6,SWITZERLAND,European sample,SCB,consumption,249.48,standard units per 10000 population,present,461.55,54.1,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,6,SWITZERLAND,European sample,Non-SCB,consumption,212.07,standard units per 10000 population,present,461.55,45.9,46,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,6,SWITZERLAND,European sample,SCB,expenditure,22792.08,2024 Q4 USD per 10000 population,present,65079.74,35.0,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,6,SWITZERLAND,European sample,Non-SCB,expenditure,42287.66,2024 Q4 USD per 10000 population,present,65079.74,65.0,65,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,7,SWEDEN,European sample,SCB,consumption,286.09,standard units per 10000 population,present,455.45,62.8,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,7,SWEDEN,European sample,Non-SCB,consumption,169.36,standard units per 10000 population,present,455.45,37.2,37,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,7,SWEDEN,European sample,SCB,expenditure,13971.88,2024 Q4 USD per 10000 population,present,30643.28,45.6,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,7,SWEDEN,European sample,Non-SCB,expenditure,16671.40,2024 Q4 USD per 10000 population,present,30643.28,54.4,54,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,8,UNITED KINGDOM,European sample,SCB,consumption,184.50,standard units per 10000 population,present,420.01,43.9,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,8,UNITED KINGDOM,European sample,Non-SCB,consumption,235.52,standard units per 10000 population,present,420.01,56.1,56,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,8,UNITED KINGDOM,European sample,SCB,expenditure,21818.02,2024 Q4 USD per 10000 population,present,89841.84,24.3,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,8,UNITED KINGDOM,European sample,Non-SCB,expenditure,68023.83,2024 Q4 USD per 10000 population,present,89841.84,75.7,76,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,9,SLOVENIA,European sample,SCB,consumption,94.53,standard units per 10000 population,present,339.22,27.9,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,9,SLOVENIA,European sample,Non-SCB,consumption,244.69,standard units per 10000 population,present,339.22,72.1,72,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,9,SLOVENIA,European sample,SCB,expenditure,17690.88,2024 Q4 USD per 10000 population,present,53357.86,33.2,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,9,SLOVENIA,European sample,Non-SCB,expenditure,35666.98,2024 Q4 USD per 10000 population,present,53357.86,66.8,67,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,10,IRELAND,European sample,SCB,consumption,115.85,standard units per 10000 population,present,327.30,35.4,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,10,IRELAND,European sample,Non-SCB,consumption,211.45,standard units per 10000 population,present,327.30,64.6,65,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,10,IRELAND,European sample,SCB,expenditure,5166.22,2024 Q4 USD per 10000 population,present,33959.86,15.2,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,10,IRELAND,European sample,Non-SCB,expenditure,28793.65,2024 Q4 USD per 10000 population,present,33959.86,84.8,85,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,11,SPAIN,European sample,SCB,consumption,124.26,standard units per 10000 population,present,290.54,42.8,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,11,SPAIN,European sample,Non-SCB,consumption,166.29,standard units per 10000 population,present,290.54,57.2,57,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,11,SPAIN,European sample,SCB,expenditure,12634.72,2024 Q4 USD per 10000 population,present,51165.91,24.7,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,11,SPAIN,European sample,Non-SCB,expenditure,38531.19,2024 Q4 USD per 10000 population,present,51165.91,75.3,75,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,12,NORWAY,European sample,SCB,consumption,143.84,standard units per 10000 population,present,277.80,51.8,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,12,NORWAY,European sample,Non-SCB,consumption,133.96,standard units per 10000 population,present,277.80,48.2,48,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,12,NORWAY,European sample,SCB,expenditure,7373.98,2024 Q4 USD per 10000 population,present,19976.22,36.9,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,12,NORWAY,European sample,Non-SCB,expenditure,12602.24,2024 Q4 USD per 10000 population,present,19976.22,63.1,63,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,13,PORTUGAL,European sample,SCB,consumption,142.93,standard units per 10000 population,present,270.78,52.8,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,13,PORTUGAL,European sample,Non-SCB,consumption,127.85,standard units per 10000 population,present,270.78,47.2,47,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,13,PORTUGAL,European sample,SCB,expenditure,12084.84,2024 Q4 USD per 10000 population,present,30573.76,39.5,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,13,PORTUGAL,European sample,Non-SCB,expenditure,18488.91,2024 Q4 USD per 10000 population,present,30573.76,60.5,60,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,14,CZECHIA,European sample,SCB,consumption,46.22,standard units per 10000 population,present,258.90,17.9,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,14,CZECHIA,European sample,Non-SCB,consumption,212.68,standard units per 10000 population,present,258.90,82.1,82,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,14,CZECHIA,European sample,SCB,expenditure,6555.70,2024 Q4 USD per 10000 population,present,27235.73,24.1,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,14,CZECHIA,European sample,Non-SCB,expenditure,20680.03,2024 Q4 USD per 10000 population,present,27235.73,75.9,76,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,15,CROATIA,European sample,SCB,consumption,87.07,standard units per 10000 population,present,240.59,36.2,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,15,CROATIA,European sample,Non-SCB,consumption,153.52,standard units per 10000 population,present,240.59,63.8,64,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,15,CROATIA,European sample,SCB,expenditure,12257.36,2024 Q4 USD per 10000 population,present,27910.51,43.9,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,15,CROATIA,European sample,Non-SCB,expenditure,15653.16,2024 Q4 USD per 10000 population,present,27910.51,56.1,56,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,16,SLOVAKIA,European sample,SCB,consumption,92.15,standard units per 10000 population,present,236.26,39.0,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,16,SLOVAKIA,European sample,Non-SCB,consumption,144.12,standard units per 10000 population,present,236.26,61.0,61,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,16,SLOVAKIA,European sample,SCB,expenditure,7437.81,2024 Q4 USD per 10000 population,present,24127.93,30.8,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,16,SLOVAKIA,European sample,Non-SCB,expenditure,16690.12,2024 Q4 USD per 10000 population,present,24127.93,69.2,69,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,17,FINLAND,European sample,SCB,consumption,148.47,standard units per 10000 population,present,236.16,62.9,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,17,FINLAND,European sample,Non-SCB,consumption,87.68,standard units per 10000 population,present,236.16,37.1,37,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,17,FINLAND,European sample,SCB,expenditure,8835.87,2024 Q4 USD per 10000 population,present,25438.10,34.7,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,17,FINLAND,European sample,Non-SCB,expenditure,16602.23,2024 Q4 USD per 10000 population,present,25438.10,65.3,65,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,18,BELGIUM,European sample,SCB,consumption,45.58,standard units per 10000 population,present,186.86,24.4,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,18,BELGIUM,European sample,Non-SCB,consumption,141.27,standard units per 10000 population,present,186.86,75.6,76,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,18,BELGIUM,European sample,SCB,expenditure,4936.73,2024 Q4 USD per 10000 population,present,29055.27,17.0,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,18,BELGIUM,European sample,Non-SCB,expenditure,24118.53,2024 Q4 USD per 10000 population,present,29055.27,83.0,83,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,19,POLAND,European sample,SCB,consumption,71.25,standard units per 10000 population,present,157.37,45.3,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,19,POLAND,European sample,Non-SCB,consumption,86.11,standard units per 10000 population,present,157.37,54.7,55,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,19,POLAND,European sample,SCB,expenditure,5622.40,2024 Q4 USD per 10000 population,present,11445.94,49.1,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,19,POLAND,European sample,Non-SCB,expenditure,5823.54,2024 Q4 USD per 10000 population,present,11445.94,50.9,51,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,20,LITHUANIA,European sample,SCB,consumption,21.58,standard units per 10000 population,present,121.32,17.8,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,20,LITHUANIA,European sample,Non-SCB,consumption,99.73,standard units per 10000 population,present,121.32,82.2,82,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,20,LITHUANIA,European sample,SCB,expenditure,3884.88,2024 Q4 USD per 10000 population,present,8208.46,47.3,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,20,LITHUANIA,European sample,Non-SCB,expenditure,4323.57,2024 Q4 USD per 10000 population,present,8208.46,52.7,53,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,21,HUNGARY,European sample,SCB,consumption,9.06,standard units per 10000 population,present,120.83,7.5,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,21,HUNGARY,European sample,Non-SCB,consumption,111.78,standard units per 10000 population,present,120.83,92.5,93,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,21,HUNGARY,European sample,SCB,expenditure,5699.44,2024 Q4 USD per 10000 population,present,14129.34,40.3,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,21,HUNGARY,European sample,Non-SCB,expenditure,8429.90,2024 Q4 USD per 10000 population,present,14129.34,59.7,60,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,22,LATVIA,European sample,SCB,consumption,14.34,standard units per 10000 population,present,76.80,18.7,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,22,LATVIA,European sample,Non-SCB,consumption,62.46,standard units per 10000 population,present,76.80,81.3,81,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,22,LATVIA,European sample,SCB,expenditure,0,2024 Q4 USD per 10000 population,calculated_zero,2371.80,0,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,22,LATVIA,European sample,Non-SCB,expenditure,2371.80,2024 Q4 USD per 10000 population,present,2371.80,100.0,100,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,23,ROMANIA,European sample,SCB,consumption,4.71,standard units per 10000 population,present,75.19,6.3,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,23,ROMANIA,European sample,Non-SCB,consumption,70.47,standard units per 10000 population,present,75.19,93.7,94,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,23,ROMANIA,European sample,SCB,expenditure,975.98,2024 Q4 USD per 10000 population,present,3650.68,26.7,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,23,ROMANIA,European sample,Non-SCB,expenditure,2674.70,2024 Q4 USD per 10000 population,present,3650.68,73.3,73,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,24,BULGARIA,European sample,SCB,consumption,16.75,standard units per 10000 population,present,38.27,43.8,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,24,BULGARIA,European sample,Non-SCB,consumption,21.51,standard units per 10000 population,present,38.27,56.2,56,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,24,BULGARIA,European sample,SCB,expenditure,4421.61,2024 Q4 USD per 10000 population,present,6806.38,65.0,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,24,BULGARIA,European sample,Non-SCB,expenditure,2384.77,2024 Q4 USD per 10000 population,present,6806.38,35.0,35,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,25,ESTONIA,European sample,SCB,consumption,0,standard units per 10000 population,calculated_zero,0.09,0,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+A,25,ESTONIA,European sample,Non-SCB,consumption,0.09,standard units per 10000 population,present,0.09,100.0,100,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,25,ESTONIA,European sample,SCB,expenditure,0,2024 Q4 USD per 10000 population,calculated_zero,75.87,0,NA,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
+B,25,ESTONIA,European sample,Non-SCB,expenditure,75.87,2024 Q4 USD per 10000 population,present,75.87,100.0,100,defined,12,data/final/scenario_analysis/longer_followup/3y/country_scb_summary.csv
