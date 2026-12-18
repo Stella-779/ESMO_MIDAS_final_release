@@ -14,6 +14,11 @@ and Supplementary 1/2/4–11. Main 2 has a separate trend CSV. Main 3 values rem
 See [column definitions](source_data/README.md). SF2 supplies box summaries; SF11
 supplies country medians and counts.
 
+## Study protocol and cross-checks
+
+- [Study protocol (PDF)](protocol/ESMO_MIDAS_Study_Protocol.pdf) describes drug selection, clinical benefit assessment and sales analyses.
+- [Cross-check script](crosscheck_Y.J./cc_0426.R) runs separately from the main analysis and requires the input files referenced under `current_sources/`, including licensed MIDAS inputs.
+
 ## Run
 
 Use R. In a separate working copy, supply the authorised
